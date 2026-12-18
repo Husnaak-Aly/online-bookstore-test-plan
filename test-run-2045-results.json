@@ -1,0 +1,761 @@
+{
+  "testRun": {
+    "id": 2045,
+    "name": "Online Book Store – Test Run 1",
+    "status": "in-progress",
+    "executionDate": "2026-12-18T10:05:49.031Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 70091,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-CHK-06 - Checkout with missing shipping address",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 70086,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-CHK-01 - Successful checkout with card payment",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 70084,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-CART-03 - Update the quantity of a book in the cart",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7116
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 70064,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-REG-01 - Register with valid details",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7109
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 70068,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-LOGIN-01 - Login with valid credentials",
+      "sectionPaths": [
+        "Login & Logout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7110
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 70072,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-PWD-01 - Reset password using a valid reset link",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7111
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 70076,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-SRCH-03 - Search with a partial, lowercase keyword",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7112
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 70080,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-FLT-02 - Filter results by price range",
+      "sectionPaths": [
+        "Filter & Sort"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7114
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 70092,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-ORD-01 - View order history",
+      "sectionPaths": [
+        "Order History"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7118
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 70087,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-CHK-02 - Checkout with Cash on Delivery",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 70088,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-CHK-03 - Payment declined by the gateway",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 70065,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-REG-02 - Register with an already registered email",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7109
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 70069,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-LOGIN-02 - Login with an incorrect password",
+      "sectionPaths": [
+        "Login & Logout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7110
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 70073,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-PWD-02 - Reset link expired",
+      "sectionPaths": [
+        "Password Reset"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7111
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 70077,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-SRCH-04 - Search with no matching results",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7112
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 70081,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-DET-01 - View book details page",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7115
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 70093,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-PRF-01 - Update phone number in profile",
+      "sectionPaths": [
+        "Profile"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7119
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 70066,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-REG-03 - Register with a password shorter than 8 characters",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7109
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 70070,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-LOGIN-03 - Account locked after 5 failed login attempts",
+      "sectionPaths": [
+        "Login & Logout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7110
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 70074,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-SRCH-01 - Search a book by title",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7112
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 70078,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-BRW-01 - Browse books by category",
+      "sectionPaths": [
+        "Browse Catalog"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7113
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 70082,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-CART-01 - Add an in-stock book to the cart",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7116
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 70094,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-PRF-02 - Change password from profile",
+      "sectionPaths": [
+        "Profile"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7119
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 70089,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-CHK-04 - Checkout with an empty cart",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 70079,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-FLT-01 - Sort results by price low to high",
+      "sectionPaths": [
+        "Filter & Sort"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7114
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 70067,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-REG-04 - Register with required fields empty",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7109
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 70071,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-LOGIN-04 - Logout",
+      "sectionPaths": [
+        "Login & Logout"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7110
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 70075,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-SRCH-02 - Search books by author",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7112
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 70083,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-CART-02 - Out-of-stock book cannot be added",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7116
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 70085,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-CART-04 - Remove a book from the cart",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7116
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 70090,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-CHK-05 - Guest tries to check out",
+      "sectionPaths": [
+        "Checkout & Payment"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7117
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 413,
+      "executedByName": "Husnaak Mansoor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 31,
+    "passed": 24,
+    "failed": 5,
+    "skipped": 0,
+    "duration": 0
+  }
+}

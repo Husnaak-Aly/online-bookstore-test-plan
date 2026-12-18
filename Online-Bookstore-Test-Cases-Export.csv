@@ -1,0 +1,83 @@
+﻿Test Case ID,Test Suite,Section,Test Scenario,Preconditions,Test Steps,Expected Result,Status,Comments,Defect,Priority,Test Type,Requirement,Executed By,Execution Date
+TC-REG-01,Registration & Login,Registration,Register with valid details,User is not logged in,"1. Open the Register page
+2. Enter a valid full name
+3. Enter a new email address
+4. Enter a valid password (e.g. Test1234)
+5. Click Register","Account is created and the message ""Registration successful"" is shown",Passed,,,High,"Smoke, Regression, Automation Candidate",FR-01,Husnaak Mansoor,2026-12-18
+TC-REG-02,Registration & Login,Registration,Register with an already registered email,An account exists for ali@example.com,"1. Open the Register page
+2. Enter a valid name
+3. Enter ali@example.com
+4. Enter a valid password
+5. Click Register","Message ""Email is already registered"" is shown and no new account is created",Passed,,,High,"Negative, Regression",FR-01,Husnaak Mansoor,2026-12-18
+TC-REG-03,Registration & Login,Registration,Register with a password shorter than 8 characters,User is not logged in,"1. Open the Register page
+2. Enter a valid name and a new email
+3. Enter password abc12
+4. Click Register",Validation message about password rules is shown and the account is not created,Failed,Account was created with a 5-character password; minimum length not enforced,GitHub #1,Medium,"Negative, Regression",FR-01,Husnaak Mansoor,2026-12-18
+TC-REG-04,Registration & Login,Registration,Register with required fields empty,User is not logged in,"1. Open the Register page
+2. Leave all fields empty
+3. Click Register","Required-field messages are shown for name, email and password",Passed,,,Medium,Negative,FR-01,Husnaak Mansoor,2026-12-18
+TC-LOGIN-01,Registration & Login,Login & Logout,Login with valid credentials,A registered account exists,"1. Open the Login page
+2. Enter the registered email
+3. Enter the correct password
+4. Click Login",User is redirected to the homepage and the user's name is shown in the header,Passed,,,High,"Smoke, Regression, Automation Candidate",FR-02,Husnaak Mansoor,2026-12-18
+TC-LOGIN-02,Registration & Login,Login & Logout,Login with an incorrect password,A registered account exists,"1. Open the Login page
+2. Enter the registered email
+3. Enter a wrong password
+4. Click Login","Message ""Invalid email or password"" is shown and the user stays on the Login page",Passed,,,High,"Negative, Regression, Automation Candidate",FR-02,Husnaak Mansoor,2026-12-18
+TC-LOGIN-03,Registration & Login,Login & Logout,Account locked after 5 failed login attempts,A registered account exists,"1. Open the Login page
+2. Enter the registered email with a wrong password
+3. Click Login
+4. Repeat steps 2-3 four more times (5 attempts in total)","Account is locked for 15 minutes and message ""Account locked. Try again in 15 minutes"" is shown",Failed,Account not locked after 5 failed attempts; 6th attempt still processed,GitHub #2,High,"Negative, Regression",FR-02,Husnaak Mansoor,2026-12-18
+TC-LOGIN-04,Registration & Login,Login & Logout,Logout,User is logged in,"1. Click the user name in the header
+2. Click Logout",User is logged out and redirected to the homepage; account pages are no longer accessible,Passed,,,Medium,"Regression, Automation Candidate",FR-02,Husnaak Mansoor,2026-12-18
+TC-PWD-01,Registration & Login,Password Reset,Reset password using a valid reset link,A registered account exists,"1. Click ""Forgot password"" on the Login page
+2. Enter the registered email and submit
+3. Open the reset link from the email within 30 minutes
+4. Enter and confirm a new valid password
+5. Log in with the new password",Password is changed and the user can log in with the new password,Passed,,,Medium,Regression,FR-03,Husnaak Mansoor,2026-12-18
+TC-PWD-02,Registration & Login,Password Reset,Reset link expired,User requested a reset link more than 30 minutes ago,1. Open the expired reset link,"Message ""This link has expired"" is shown and the password is not changed",Passed,,,Medium,Negative,FR-03,Husnaak Mansoor,2026-12-18
+TC-SRCH-01,Browse & Search,Search,Search a book by title,User is on the homepage,"1. Type ""Clean Code"" in the search bar
+2. Press Enter","Books whose title contains ""Clean Code"" are displayed",Passed,,,High,"Smoke, Regression, Automation Candidate",FR-05,Husnaak Mansoor,2026-12-18
+TC-SRCH-02,Browse & Search,Search,Search books by author,User is on the homepage,"1. Type ""Robert C. Martin"" in the search bar
+2. Press Enter",Books written by Robert C. Martin are displayed,Passed,,,High,"Regression, Automation Candidate",FR-05,Husnaak Mansoor,2026-12-18
+TC-SRCH-03,Browse & Search,Search,"Search with a partial, lowercase keyword",User is on the homepage,"1. Type ""clean"" in the search bar
+2. Press Enter","Books containing ""Clean"" in the title are displayed (search is case-insensitive)",Passed,,,Medium,Regression,FR-05,Husnaak Mansoor,2026-12-18
+TC-SRCH-04,Browse & Search,Search,Search with no matching results,User is on the homepage,"1. Type ""xyzabc123"" in the search bar
+2. Press Enter","Message ""No books found"" is shown",Passed,,,Medium,"Negative, Regression",FR-05,Husnaak Mansoor,2026-12-18
+TC-BRW-01,Browse & Search,Browse Catalog,Browse books by category,User is on the homepage,"1. Click the ""Fiction"" category","Only Fiction books are shown, at most 20 per page, with cover, title, author and price",Passed,,,High,"Smoke, Regression",FR-04,Husnaak Mansoor,2026-12-18
+TC-FLT-01,Browse & Search,Filter & Sort,Sort results by price low to high,Search results are displayed,"1. Select sort option ""Price: Low to High""",Books are listed in ascending order of price,Failed,"Rs. 2,500 book shown before Rs. 1,800 book; sorting incorrect",GitHub #3,Medium,"Regression, Automation Candidate",FR-06,Husnaak Mansoor,2026-12-18
+TC-FLT-02,Browse & Search,Filter & Sort,Filter results by price range,Search results are displayed,"1. Set price range Rs. 1,000 - 2,000
+2. Apply the filter","Only books priced between Rs. 1,000 and Rs. 2,000 are shown",Passed,,,Medium,Regression,FR-06,Husnaak Mansoor,2026-12-18
+TC-DET-01,Book Details,Book Details,View book details page,Search results are displayed,1. Click on a book title,"Details page shows title, author, ISBN, description, price, stock availability and reviews",Passed,,,High,"Smoke, Regression",FR-07,Husnaak Mansoor,2026-12-18
+TC-CART-01,Shopping Cart,Cart,Add an in-stock book to the cart,User is on the details page of an in-stock book,"1. Click ""Add to Cart""",Book appears in the cart and the cart count increases by 1,Passed,,,High,"Smoke, Regression, Automation Candidate",FR-08,Husnaak Mansoor,2026-12-18
+TC-CART-02,Shopping Cart,Cart,Out-of-stock book cannot be added,User is on the details page of an out-of-stock book,"1. Check the ""Add to Cart"" button","""Add to Cart"" is disabled and ""Out of stock"" is shown",Passed,,,High,"Negative, Regression",FR-08,Husnaak Mansoor,2026-12-18
+TC-CART-03,Shopping Cart,Cart,Update the quantity of a book in the cart,"Cart has 1 copy of a book priced Rs. 2,000","1. Open the cart
+2. Change the quantity to 3","Cart total updates to Rs. 6,000",Failed,"Total still Rs. 2,000 after changing quantity to 3; updates only after page refresh",GitHub #4,High,"Regression, Automation Candidate",FR-09,Husnaak Mansoor,2026-12-18
+TC-CART-04,Shopping Cart,Cart,Remove a book from the cart,Cart has two different books,"1. Open the cart
+2. Click Remove for the first book",Only the second book remains and the total is recalculated,Passed,,,High,Regression,FR-09,Husnaak Mansoor,2026-12-18
+TC-CHK-01,Checkout & Payment,Checkout & Payment,Successful checkout with card payment,User is logged in and the cart has at least one book,"1. Click Checkout
+2. Enter a valid shipping address
+3. Select Card and enter valid test card details
+4. Click Place Order","Order is placed, confirmation page shows a unique order ID, confirmation email is sent and the cart is empty",Blocked,Payment gateway sandbox unavailable; card payment could not be tested,GitHub #6,High,"Smoke, Regression, Automation Candidate","FR-10, FR-11, FR-12",Husnaak Mansoor,2026-12-18
+TC-CHK-02,Checkout & Payment,Checkout & Payment,Checkout with Cash on Delivery,User is logged in and the cart has at least one book,"1. Click Checkout
+2. Enter a valid shipping address
+3. Select Cash on Delivery
+4. Click Place Order",Order is placed and the confirmation page with order ID is shown,Passed,,,High,Regression,"FR-10, FR-12",Husnaak Mansoor,2026-12-18
+TC-CHK-03,Checkout & Payment,Checkout & Payment,Payment declined by the gateway,User is logged in and is on the payment step,"1. Enter a test card that will be declined
+2. Click Place Order","Message ""Payment failed. Please try another method"" is shown, no order is created and items stay in the cart",Blocked,Payment gateway sandbox unavailable; declined-card scenario could not be tested,GitHub #6,High,"Negative, Regression",FR-11,Husnaak Mansoor,2026-12-18
+TC-CHK-04,Checkout & Payment,Checkout & Payment,Checkout with an empty cart,User is logged in and the cart is empty,"1. Open the cart
+2. Click Checkout","Message ""Your cart is empty"" is shown and checkout does not start",Passed,,,Medium,Negative,FR-10,Husnaak Mansoor,2026-12-18
+TC-CHK-05,Checkout & Payment,Checkout & Payment,Guest tries to check out,User is not logged in and the cart has at least one book,"1. Click Checkout
+2. Log in on the Login page",User is redirected to Login; after login the cart items are still in the cart,Passed,,,High,"Negative, Regression",FR-10,Husnaak Mansoor,2026-12-18
+TC-CHK-06,Checkout & Payment,Checkout & Payment,Checkout with missing shipping address,User is logged in and the cart has at least one book,"1. Click Checkout
+2. Leave the address fields empty
+3. Click Continue",Required-field messages are shown and the user cannot continue,Failed,User reaches payment step with empty shipping address,GitHub #5,Medium,Negative,FR-10,Husnaak Mansoor,2026-12-18
+TC-ORD-01,Orders & Profile,Order History,View order history,User is logged in and has placed 2 orders,"1. Open My Account
+2. Click My Orders","Both orders are listed with order ID, date, items, total and status",Passed,,,Medium,Regression,FR-13,Husnaak Mansoor,2026-12-18
+TC-PRF-01,Orders & Profile,Profile,Update phone number in profile,User is logged in,"1. Open My Account
+2. Change the phone number
+3. Click Save","Message ""Profile updated"" is shown and the new phone number is displayed",Passed,,,Medium,Regression,FR-14,Husnaak Mansoor,2026-12-18
+TC-PRF-02,Orders & Profile,Profile,Change password from profile,User is logged in,"1. Open My Account > Change Password
+2. Enter the current password and a new valid password
+3. Click Save
+4. Log out and log in with the new password",Password is updated and login works with the new password,Passed,,,Medium,Regression,FR-14,Husnaak Mansoor,2026-12-18
